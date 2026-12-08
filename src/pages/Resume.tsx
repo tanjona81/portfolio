@@ -52,12 +52,12 @@ const Resume: FC<ResumeProps> = ({}) => {
                         <p className='font-light'>INSTAT Madagascar</p>
                     </section>
                     <section className='gap-2'>
-                        <p className='font-light'>NOV. 2023 - NOW</p>
+                        <p className='font-light'>JUIL. 2026 - NOV. 2026</p>
                         <button className='text-slate-900 text-lg'
                         onClick={handleClickOpen('paper')} name='open'>
-                            FullStack Developer
+                            Intern FullStack Developer
                         </button>
-                        <p className='font-light'>Freelance</p>
+                        <p className='font-light'>INSTAT Madagascar</p>
                     </section>
                     <Dialog
                         open={open}
@@ -94,16 +94,21 @@ const Resume: FC<ResumeProps> = ({}) => {
                 </div>
                 <div className='flex flex-col w-full rounded-xl bg-amber-500 bg-opacity-80 hover:bg-opacity-95 duration-300
                  p-4 gap-5'>
-                    <h2 className='font-bold text-lg text-center text-slate-900'>EDUCATION</h2>
+                    <h2 className='font-bold text-lg text-center text-slate-900'>FORMATION</h2>
                     <section className='gap-2'>
                         <p className='font-light'>2019 - 2022</p>
-                        <h3 className='text-slate-900 text-lg'>Bachelor's degree in Development</h3>
+                        <h3 className='text-slate-900 text-lg'>Bachelor's degree in Computer Science</h3>
                         <p className='font-light'>ITUniversity Madagascar</p>
                     </section>
                     <section className='gap-2'>
                         <p className='font-light'>JAN. 2023</p>
                         <h3 className='text-slate-900 text-lg'>Certificate in Web Development</h3>
                         <p className='font-light'>Orange Digital Center</p>
+                    </section>
+                    <section className='gap-2'>
+                        <p className='font-light'>2024 - 2026</p>
+                        <h3 className='text-slate-900 text-lg'>Master's degree in Computer Science</h3>
+                        <p className='font-light'>ESTIA Institute of technology (Bidart, France)</p>
                     </section>
                 </div>
             </div>

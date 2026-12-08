@@ -24,7 +24,7 @@ const Home =() => {
             <div className='flex flex-col justify-center items-center gap-4 w-full'>
                 <h2 className='text-lg lg:text-xl text-slate-100'>Hello, I am </h2>
                 <h1 className='text-3xl lg:text-4xl text-amber-500'>Tanjona Rajoelison</h1>
-                <h2 className='text-lg lg:text-xl text-slate-100 font-semibold'>a FullStack and Mobile Developer</h2>
+                <h2 className='text-lg lg:text-xl text-slate-100 font-semibold'>a FullStack Developer</h2>
                 <p className='text-sm lg:text-base text-slate-100' >
                     Welcome to my official portfolio website, where I take immense pride in presenting a comprehensive 
                     display of my personalities, works, and skills.

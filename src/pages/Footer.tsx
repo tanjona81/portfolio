@@ -51,7 +51,7 @@ const Footer: FC<FooterProps> = ({}) => {
                 </Link>
             </div>
             <div className='text-teal-100 text-sm'>
-                © 2023 Tanjona Rajoelison
+                © 2026 Tanjona Rajoelison
             </div>
         </div>
     )

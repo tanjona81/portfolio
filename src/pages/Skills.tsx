@@ -16,17 +16,17 @@ export default function Skills(){
                             <div className='flex flex-col'>
                                 <div className='flex items-center gap-2'>
                                     <AiFillCheckCircle className='text-slate-100'/>
-                                    <span className='text-slate-100'>Node.js (Express.js)</span>
+                                    <span className='text-slate-100'>Go (Golang)</span>
                                 </div>
                                 <div className='flex items-center gap-2'>
                                     <AiFillCheckCircle className='opacity-0'/>
-                                    <span className='text-slate-300 font-light'>Advanced</span>
+                                    <span className='text-slate-300 font-light'>Intermediate</span>
                                 </div>
                             </div>
                             <div className='flex flex-col'>
                                 <div className='flex items-center gap-2'>
                                     <AiFillCheckCircle className='text-slate-100'/>
-                                    <span className='text-slate-100'>PHP (Laravel)</span>
+                                    <span className='text-slate-100'>Node.js (Express.js)</span>
                                 </div>
                                 <div className='flex items-center gap-2'>
                                     <AiFillCheckCircle className='opacity-0'/>
@@ -41,6 +41,16 @@ export default function Skills(){
                                 <div className='flex items-center gap-2'>
                                     <AiFillCheckCircle className='opacity-0'/>
                                     <span className='text-slate-300 font-light'>Intermediate</span>
+                                </div>
+                            </div>
+                            <div className='flex flex-col'>
+                                <div className='flex items-center gap-2'>
+                                    <AiFillCheckCircle className='text-slate-100'/>
+                                    <span className='text-slate-100'>Python</span>
+                                </div>
+                                <div className='flex items-center gap-2'>
+                                    <AiFillCheckCircle className='opacity-0'/>
+                                    <span className='text-slate-300 font-light'>Basic</span>
                                 </div>
                             </div>
                         </div>
@@ -92,17 +102,7 @@ export default function Skills(){
                                 </div>
                                 <div className='flex items-center gap-2'>
                                     <AiFillCheckCircle className='opacity-0'/>
-                                    <span className='text-slate-300 font-light'>Advanced</span>
-                                </div>
-                            </div>
-                            <div className='flex flex-col'>
-                                <div className='flex items-center gap-2'>
-                                    <AiFillCheckCircle className='text-slate-100'/>
-                                    <span className='text-slate-100'>Next</span>
-                                </div>
-                                <div className='flex items-center gap-2'>
-                                    <AiFillCheckCircle className='opacity-0'/>
-                                    <span className='text-slate-300 font-light'>Advanced</span>
+                                    <span className='text-slate-300 font-light'>Intermediate</span>
                                 </div>
                             </div>
                         </div>
@@ -114,7 +114,7 @@ export default function Skills(){
                                 </div>
                                 <div className='flex items-center gap-2'>
                                     <AiFillCheckCircle className='opacity-0'/>
-                                    <span className='text-slate-300 font-light'>Advanced</span>
+                                    <span className='text-slate-300 font-light'>Intermediate</span>
                                 </div>
                             </div>
                             <div className='flex flex-col'>
@@ -132,39 +132,49 @@ export default function Skills(){
                 </div>
                 <div className='flex flex-col w-full rounded-3xl bg-slate-950 border-slate-900 border-2 bg-opacity-80 hover:bg-opacity-95 duration-300
                  p-4 gap-5 justify-center items-center'>
-                    <h2 className='font-bold text-amber-500 text-center text-lg'>Mobile Developer</h2>
+                    <h2 className='font-bold text-amber-500 text-center text-lg'>Others</h2>
                     <section className='grid grid-cols-2 justify-items-center gap-12'>
                         <div className='flex gap-4 flex-col'>
                             <div className='flex flex-col'>
                                 <div className='flex items-center gap-2'>
                                     <AiFillCheckCircle className='text-slate-100'/>
-                                    <span className='text-slate-100'>Flutter</span>
+                                    <span className='text-slate-100'>Docker</span>
                                 </div>
                                 <div className='flex items-center gap-2'>
                                     <AiFillCheckCircle className='opacity-0'/>
                                     <span className='text-slate-300 font-light'>Intermediate</span>
                                 </div>
                             </div>
-                            {/* <div className='flex flex-col'>
+                            <div className='flex flex-col'>
                                 <div className='flex items-center gap-2'>
                                     <AiFillCheckCircle className='text-slate-100'/>
-                                    <span className='text-slate-100'>Ionic</span>
+                                    <span className='text-slate-100'>Kubernetes</span>
                                 </div>
                                 <div className='flex items-center gap-2'>
                                     <AiFillCheckCircle className='opacity-0'/>
                                     <span className='text-slate-300 font-light'>Intermediate</span>
                                 </div>
-                            </div> */}
+                            </div>
                         </div>
                         <div className='flex gap-4 flex-col'>
                             <div className='flex flex-col'>
                                 <div className='flex items-center gap-2'>
                                     <AiFillCheckCircle className='text-slate-100'/>
-                                    <span className='text-slate-100'>Sqlite</span>
+                                    <span className='text-slate-100'>Prometheus</span>
                                 </div>
                                 <div className='flex items-center gap-2'>
                                     <AiFillCheckCircle className='opacity-0'/>
-                                    <span className='text-slate-300 font-light'>Intermediate</span>
+                                    <span className='text-slate-300 font-light'>Basic</span>
+                                </div>
+                            </div>
+                            <div className='flex flex-col'>
+                                <div className='flex items-center gap-2'>
+                                    <AiFillCheckCircle className='text-slate-100'/>
+                                    <span className='text-slate-100'>Grafana</span>
+                                </div>
+                                <div className='flex items-center gap-2'>
+                                    <AiFillCheckCircle className='opacity-0'/>
+                                    <span className='text-slate-300 font-light'>Basic</span>
                                 </div>
                             </div>
                         </div>

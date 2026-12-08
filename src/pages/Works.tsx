@@ -64,7 +64,7 @@ const Works: FC<WorksProps> = ({}) => {
    return (
         <Element name='works' className='flex flex-col gap-10 lg:gap-10 items-center justify-center lg:w-[80%] w-[90%] 
         lg:h-[100vh] h-auto'>
-            <H1Title>My Works</H1Title>
+            <H1Title>My School Projects</H1Title>
             <div className='grid lg:grid-cols-2 gap-6'>
                 <div className="flex flex-col items-center p-4 lg:justify-self-end justify-self-center border border-slate-500 rounded-2xl 
                 bg-slate-500 gap-2 w-full">
